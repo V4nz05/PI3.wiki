@@ -6,9 +6,12 @@
 
 ## Revisão da literatura
 
+Neste projeto, foi desenvolvido um Web Service para integrar a API do Jira, com o objetivo de exibir informações sobre as ISSUES aos clientes. A linguagem de programação escolhida foi JavaScript, com Node.js. O servidor foi construído com Express, utilizando Axios para as requisições assíncronas. Para facilitar o autoreload da aplicação, foi utilizado o Nodemon. A motivação para esse projeto foi a necessidade de compartilhar informações específicas das ISSUES do Jira com os clientes, sem a exigência de fornecer acesso direto ao sistema Jira.
+
 https://refaqi.faqi.edu.br/index.php/refaqi/article/view/8/6
 
-[Deve-se citar trabalhos relacionados ao seu problema ou da área que estão mais próximos (para casos específicos); o que estiver mais próximo do seu trabalho. Os trabalhos são citados para destacar o que já foi feito de importante e resultados obtidos sobre o problema em questão. São trabalhos que complementam ou que são utilizados para fins de comparação. Citar sempre a referência completa se estiver relacionado diretamente com o trabalho, explicar o objetivo e detalhes gerais enfatizando as diferenças com o seu trabalho Indicar os resultados que serão utilizados para comparação com o seu trabalho Destacar os pontos positivos e negativos do trabalho. Citam-se os negativos por que no seu trabalho seriam positivos.]
+https://github.com/BrasilAPI/BrasilAPI
+https://github.com/aisstream
 
 ## Materiais e Métodos
 
