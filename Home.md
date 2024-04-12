@@ -2,13 +2,13 @@
 
 ## Introdução
 
-O consumo de APIs desempenha um papel fundamental no desenvolvimento de aplicativos modernos, permitindo que diferentes sistemas se comuniquem e compartilhem dados de maneira eficiente e segura. Neste contexto, compreender os princípios e técnicas para consumir APIs é essencial para os desenvolvedores que buscam criar soluções integradas e escaláveis.
+O consumo de APIs desempenha um papel fundamental no desenvolvimento de aplicativos modernos, permitindo a comunicação eficiente e segura entre diferentes sistemas e o compartilhamento de dados. Compreender os princípios e técnicas para consumir APIs é essencial para os desenvolvedores que buscam criar soluções integradas e escaláveis.
 
-Este projeto tem como principal o consumo de APIs utilizando a linguagem C# e a amostragem desses dados em interface gráfica. Ao explorar este tema, os desenvolvedores adquirem conhecimento sobre como realizar solicitações HTTP, interpretar respostas e manipular dados de maneira eficaz. Essa compreensão sólida é crucial para o desenvolvimento posterior, fornecendo uma base robusta para a criação de aplicativos que interagem com uma variedade de serviços e plataformas.
+Este projeto tem como foco principal o consumo de APIs utilizando a linguagem C# e a apresentação desses dados em uma interface gráfica. Após a fase de estudo inicial, avançaremos para a implementação de uma aplicação destinada a coletar dados meteorológicos e dos dados das coordenadas das embarcações. Isso envolverá o uso de bibliotecas e APIs relevantes para garantir a precisão e a atualização das informações obtidas, estabelecendo um sistema eficiente de captura e armazenamento de dados.
 
-Ao longo deste processo de aprendizado, os desenvolvedores não apenas aprendem a usar ferramentas e bibliotecas específicas, mas também desenvolvem uma compreensão mais profunda dos princípios subjacentes ao funcionamento das APIs. Isso os capacita a resolver desafios complexos de integração e a criar soluções personalizadas que atendam às necessidades específicas de seus projetos.
+A etapa subsequente consistirá no tratamento dos dados coletados. Esses dados serão então integrados ao ambiente Unity, onde uma interface interativa será desenvolvida para proporcionar uma experiência envolvente e visualmente atraente aos usuários, fazendo uso dos recursos gráficos e de design do Unity.
 
-Em suma, o estudo do consumo de APIs em C# é uma etapa crucial no caminho para se tornar um desenvolvedor versátil e capacitado, capaz de criar aplicativos poderosos e conectados que aproveitam ao máximo o vasto ecossistema de serviços e recursos disponíveis na web.
+Durante todo o processo, daremos especial atenção ao desenvolvimento de uma lógica coesa e intuitiva na aplicação Unity, garantindo que a interação com os dados seja não apenas informativa, mas também agradável e fácil de usar para o público-alvo. Serão adotadas as melhores práticas de programação, design e documentação.
 
 ## Revisão da literatura
 
