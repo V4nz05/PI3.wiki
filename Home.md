@@ -12,6 +12,8 @@ https://refaqi.faqi.edu.br/index.php/refaqi/article/view/8/6
 
 ## Materiais e Métodos
 
+Se utilizou de três APIs, nas quais duas são disponibilizadas pelo BrasilAPI, e outra pelo AISSTREAM. Os softwares utilizados foram o Visual Studio 2022 e Unity na versão 2022.3.5f1.
+
 ### Materiais
 
 ### Métodos
