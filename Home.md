@@ -1,4 +1,4 @@
-# Framework de Programação de Aplicações para Integração de Dados Meteorológicos em Ambiente Visual Unity.
+# Integração de Dados Meteorológicos e Geolocalização de Embarcações em Ambiente Visual Unity Utilizando API.
 
 ## Introdução
 
