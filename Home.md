@@ -22,6 +22,11 @@ controlam essas mudanças com o objetivo de subsidiar ações de planejamento pa
  
 http://geopuc.geo.puc-rio.br/media/v12n23a4%20OLIVA,%20F.%20(1).pdf
 
+Este artigo apresenta partes do desenvolvimento de um sistema de Realidade Virtual para monitoramento e controle de subestações de Energia Elétrica, relatando as adequações realizadas na engine de jogos Unity3D para a elaboração da aplicação. Para tal propósito, foram elaboradas interfaces de 
+controle visando prover maior sensação de imersão para operadores durante as atividades de controle. São apresentadas estratégias de customização do Unity3D, com vistas à concepçãode um sistema de Realidade Virtual associado à operação, em tempo real, das subestações e diretivas de segurança. Dentre os objetivos destacam-se a verificação da possibilidade de uso e criação de pacotes da ferramenta de jogos na construção de sistemas de Realidade Virtual, bem como a validação de técnicas de imersão, comuns nestas soluções.
+
+https://www.researchgate.net/profile/Gerson-Mendes-De-Lima/publication/273444930_Uso_da_Engine_de_Jogos_Unity3D_para_Sistemas_de_Realidade_Virtual_Aplicado_a_Monitoramento_e_Controle_de_Subestacoes_de_Energia_Eletrica/links/5501709c0cf231de0769dd96/Uso-da-Engine-de-Jogos-Unity3D-para-Sistemas-de-Realidade-Virtual-Aplicado-a-Monitoramento-e-Controle-de-Subestacoes-de-Energia-Eletrica.pdf
+
 https://github.com/BrasilAPI/BrasilAPI
 https://github.com/aisstream
 
