@@ -16,6 +16,11 @@ Neste projeto, foi desenvolvido um Web Service para integrar a API do Jira, com 
 
 https://refaqi.faqi.edu.br/index.php/refaqi/article/view/8/6
 
+Este artigo trata das mudanças de tempo meteorológico e das variações do clima no Brasil através da análise da climatologia e da variabilidade espaço-temporal dos principais sistemas meteorológicos atuantes no território brasileiro, relações com extremos de chuva e consequências ambientais e efeitos sobre a sociedade. A atmosfera apresenta dinâmica complexa, sobretudo em função das interações entre os sistemas meteorológicos que atuam em 
+diversas escalas temporais e espaciais. A ação acoplada desses fenômenos e suas interações com a superfície terrestre, como os oceanos e os continentes, produz efeitos que modulam as mudanças de tempo e as variações do clima e que geram consequências ambientais e interferências sobre o homem. O objetivo deste trabalho é reunir informações acerca das características gerais e efeitos dos principais sistemas que agem sobre o Brasil, trazendo exemplos recentes que relatam tais efeitos sobre áreas urbanas e naturais. Neste contexto, torna-se importante o monitoramento e a análise dos sistemas que 
+controlam essas mudanças com o objetivo de subsidiar ações de planejamento para fornecer suporte a prevenção de eventos extremos e desastres naturais que podem provocar danos ambientais e impactos à sociedade. 
+http://geopuc.geo.puc-rio.br/media/v12n23a4%20OLIVA,%20F.%20(1).pdf
+
 https://github.com/BrasilAPI/BrasilAPI
 https://github.com/aisstream
 
