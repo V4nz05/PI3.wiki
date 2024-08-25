@@ -64,12 +64,14 @@ Ao longo do processo, enfatizamos a importância de uma abordagem sistemática, 
 
 ### Dificuldades encontradas
 
--Como iniciante, as dificuldades se encontram maior na falta de conhecimento prévio, o que as vezes tomou um tempo desproporcional à tarefa executada, coisas simples, mas que causaram dificuldades. Como a plataforma do Unity 3D, era novidade, muitas funções básicas foram aprendidas, mas trouxe um conhecimento enriquecedor.
+Como iniciante, as dificuldades se encontram maior na falta de conhecimento prévio, o que as vezes tomou um tempo desproporcional à tarefa executada, coisas simples, mas que causaram dificuldades. Como a plataforma do Unity 3D, era novidade, muitas funções básicas foram aprendidas, mas trouxe um conhecimento enriquecedor.
 
 ### Sugestões para trabalhos futuros
 
 -Melhorar a navegação do barco, incluir melhor física ao projeto, com maior realismo;
+
 -Aplicar APIs de coordenadas de embarcações para de ter um cenário com outras embarcações e maior realismo;
+
 -Substituir as APIs já existentes, por um dado meteorológico pessoal, ou seja, com dados de coleta própria para maior realismo e fidelidade com o local.
 
 ## Referências
