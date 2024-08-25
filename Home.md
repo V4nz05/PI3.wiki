@@ -38,11 +38,17 @@ https://github.com/aisstream
 
 ## Materiais e Métodos
 
-Se utilizou de três APIs, nas quais duas são disponibilizadas pelo BrasilAPI, e outra pelo AISSTREAM. Os softwares utilizados foram o Visual Studio 2022 e Unity na versão 2022.3.5f1.
+Se utilizou de duas APIs, nas quais duas são disponibilizadas pelo BrasilAPI. Os softwares utilizados foram o Visual Studio 2022 e Unity na versão 2022.3.5f1.
 
 ### Materiais
 
+Para o desenvolvimento deste projeto, foram utilizados os seguintes softwares: **Unity 3D**, na versão **2022.3.5f1**, que oferece um ambiente poderoso e flexível para a criação de experiências interativas em 3D; e o **Visual Studio 2022**, uma IDE robusta e amplamente utilizada para programação em C#, que facilita a escrita de código eficiente e a integração com diferentes APIs. A combinação dessas ferramentas permite uma abordagem eficiente tanto no desenvolvimento da lógica quanto na criação de uma interface gráfica envolvente.
+
 ### Métodos
+
+Para o desenvolvimento do projeto, foi realizado um extenso levantamento de conhecimento a partir de diversas fontes online, incluindo páginas web e tutoriais no YouTube, que forneceram uma base sólida para o entendimento das técnicas e práticas envolvidas. Estes recursos, sejam eles vídeo aulas ou conteúdos mais aprofundados, foram essenciais para direcionar o aprendizado e aplicá-lo de maneira eficaz no projeto. Adicionalmente, um curso de Unity 3D na plataforma Udemy também foi adquirido, embora este não tenha se mostrado tão enriquecedor para a aplicação específica do projeto.
+
+Além disso, foi utilizado um asset do Unity exclusivamente para o modelo do barco, enquanto o restante da interface foi criado utilizando recursos nativos da ferramenta Unity, garantindo assim uma abordagem personalizada e alinhada aos objetivos específicos do projeto.
 
 ## Resultados
 
@@ -50,13 +56,21 @@ Se utilizou de três APIs, nas quais duas são disponibilizadas pelo BrasilAPI, 
 
 ## Conclusão
 
+### Conclusão
+
+A integração de APIs em projetos de desenvolvimento de software é uma habilidade indispensável para desenvolvedores que desejam criar soluções modernas, dinâmicas e escaláveis. Este projeto demonstra a importância do consumo de APIs no contexto de uma aplicação prática, destacando a utilização de C# para o consumo de dados meteorológicos e de navegação. Através do desenvolvimento de uma interface interativa no Unity, buscamos não apenas apresentar dados de forma visualmente atraente, mas também criar uma experiência de usuário envolvente e intuitiva.
+
+Ao longo do processo, enfatizamos a importância de uma abordagem sistemática, desde a coleta e processamento de dados até a sua integração em um ambiente visual de alta qualidade. O projeto não só reforça conceitos fundamentais de integração de sistemas, mas também oferece um caso de estudo prático sobre como tecnologias modernas e práticas de programação podem ser combinadas para criar soluções inovadoras. Em última análise, o sucesso deste projeto dependerá da aplicação rigorosa das melhores práticas de desenvolvimento, garantindo um produto final que seja robusto, preciso e acessível a seus usuários.
+
 ### Dificuldades encontradas
 
-[Apresente as dificuldades encontradas durante ao longo do desenvolvimento do seu trabalho.]
+-Como iniciante, as dificuldades se encontram maior na falta de conhecimento prévio, o que as vezes tomou um tempo desproporcional à tarefa executada, coisas simples, mas que causaram dificuldades. Como a plataforma do Unity 3D, era novidade, muitas funções básicas foram aprendidas, mas trouxe um conhecimento enriquecedor.
 
 ### Sugestões para trabalhos futuros
 
-[Apresente suas sugestões de trabalhos futuros.]
+-Melhorar a navegação do barco, incluir melhor física ao projeto, com maior realismo;
+-Aplicar APIs de coordenadas de embarcações para de ter um cenário com outras embarcações e maior realismo;
+-Substituir as APIs já existentes, por um dado meteorológico pessoal, ou seja, com dados de coleta própria para maior realismo e fidelidade com o local.
 
 ## Referências
 
