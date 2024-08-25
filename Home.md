@@ -1,4 +1,4 @@
-# Integração de Dados Meteorológicos e Geolocalização de Embarcações em Ambiente Visual Unity Utilizando API.
+# Integração de Dados Meteorológicos em Ambiente Visual Unity Utilizando API.
 
 ## Introdução
 
