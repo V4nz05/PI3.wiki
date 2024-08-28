@@ -87,3 +87,7 @@ OLIVA, Fábio. Climatologia e variabilidade dos principais sistemas meteorológi
 LIMA, Gerson Mendes de; SILVA, Alexandre Carvalho; MATTOLI, Leandro Resende; PERES, Isabela Cristina Santos; CARDOSO, Alexandre; LAMOUNIER, Edgard Afonso. Uso da Engine de Jogos Unity3D para Sistemas de Realidade Virtual Aplicado a Monitoramento e Controle de Subestações de Energia Elétrica. ResearchGate, 2015. Disponível em: https://www.researchgate.net/profile/Gerson-Mendes-De-Lima/publication/273444930_Uso_da_Engine_de_Jogos_Unity3D_para_Sistemas_de_Realidade_Virtual_Aplicado_a_Monitoramento_e_Controle_de_Subestacoes_de_Energia_Eletrica/links/5501709c0cf231de0769dd96/Uso-da-Engine-de-Jogos-Unity3D-para-Sistemas-de-Realidade-Virtual-Aplicado-a-Monitoramento-e-Controle-de-Subestacoes-de-Energia-Eletrica.pdf. Acesso em: 28 mar. 2024.
 
 ARAÚJO, Gonçalo Ferreira. Jogo sério para aprendizagem da instabilidade de vertentes. GeoPUC – Revista da Pós-Graduação em Geografia da PUC-Rio, v. 12, n. 23, p. 74-99, 2013. Disponível em: https://repositorio-aberto.up.pt/handle/10216/68722. Acesso em: 29 mar. 2024.
+
+BRASILAPI. BrasilAPI. GitHub, 2024. Disponível em: https://github.com/BrasilAPI/BrasilAPI. Acesso em: 10 jun. 2024.
+
+Incontáveis vídeos do Youtube.
