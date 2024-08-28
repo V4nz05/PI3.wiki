@@ -80,4 +80,10 @@ Como iniciante, as dificuldades se encontram maior na falta de conhecimento pré
 
 ## Referências
 
-[Inserir todas as referências utilizadas. Sugere-se o uso do site referenciabibliografica.net para a geração das referências. Veja o exemplo abaixo.]
+SILVA, João. Título do artigo. Revista FAQI, v. 1, n. 1, p. 10-20, 2023. Disponível em: https://refaqi.faqi.edu.br/index.php/refaqi/article/view/8/6. Acesso em: 28 mar. 2024
+
+OLIVA, Fábio. Climatologia e variabilidade dos principais sistemas meteorológicos atuantes no Brasil, relação com chuvas intensas e impactos associados. GeoPUC – Revista da Pós-Graduação em Geografia da PUC-Rio, v. 12, n. 23, p. 74-99, 2019. Disponível em: [http://geopuc.geo.puc-rio.br/media/v12n23a4 OLIVA, F. (1).pdf](http://geopuc.geo.puc-rio.br/media/v12n23a4%20OLIVA,%20F.%20(1).pdf). Acesso em: 28 mar. 2024.
+
+LIMA, Gerson Mendes de; SILVA, Alexandre Carvalho; MATTOLI, Leandro Resende; PERES, Isabela Cristina Santos; CARDOSO, Alexandre; LAMOUNIER, Edgard Afonso. Uso da Engine de Jogos Unity3D para Sistemas de Realidade Virtual Aplicado a Monitoramento e Controle de Subestações de Energia Elétrica. ResearchGate, 2015. Disponível em: https://www.researchgate.net/profile/Gerson-Mendes-De-Lima/publication/273444930_Uso_da_Engine_de_Jogos_Unity3D_para_Sistemas_de_Realidade_Virtual_Aplicado_a_Monitoramento_e_Controle_de_Subestacoes_de_Energia_Eletrica/links/5501709c0cf231de0769dd96/Uso-da-Engine-de-Jogos-Unity3D-para-Sistemas-de-Realidade-Virtual-Aplicado-a-Monitoramento-e-Controle-de-Subestacoes-de-Energia-Eletrica.pdf. Acesso em: 28 mar. 2024.
+
+ARAÚJO, Gonçalo Ferreira. Jogo sério para aprendizagem da instabilidade de vertentes. GeoPUC – Revista da Pós-Graduação em Geografia da PUC-Rio, v. 12, n. 23, p. 74-99, 2013. Disponível em: https://repositorio-aberto.up.pt/handle/10216/68722. Acesso em: 29 mar. 2024.
