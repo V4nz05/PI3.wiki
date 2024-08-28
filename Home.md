@@ -52,7 +52,11 @@ Além disso, foi utilizado um asset do Unity exclusivamente para o modelo do bar
 
 ## Resultados
 
-[Incluir e comentar sobre: Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
+Os resultados do projeto foram satisfatórios, com a maioria dos objetivos sendo alcançados. Conseguimos implementar as principais funcionalidades previstas, como a integração de dados meteorológicos em tempo real com o ambiente Unity 3D, o que permitiu uma simulação da navegação de um barco.
+
+No entanto, ainda existem alguns pontos a serem refinados. Algumas funcionalidades apresentaram pequenos bugs que impactaram parcialmente a experiência do usuário. Além disso, percebemos que o projeto poderia se beneficiar de uma interface mais intuitiva e visualmente atraente.
+
+Apesar dos desafios e das áreas que necessitam de melhorias, o projeto proporcionou um grande aprendizado. Aprendemos muito sobre a integração de APIs com Unity, manipulação de dados em tempo real e como esses dados podem influenciar o comportamento de objetos em um ambiente 3D. Também obtivemos uma valiosa experiência na resolução de bugs e no refinamento de funcionalidades complexas. No geral, foi uma experiência enriquecedora, que nos deixou mais preparados para futuros projetos. 
 
 ## Conclusão
 
