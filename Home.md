@@ -57,6 +57,7 @@ Os resultados do projeto foram satisfatórios, com a maioria dos objetivos sendo
 No entanto, ainda existem alguns pontos a serem refinados. Algumas funcionalidades apresentaram pequenos bugs que impactaram parcialmente a experiência do usuário. Além disso, percebemos que o projeto poderia se beneficiar de uma interface mais intuitiva e visualmente atraente.
 
 Apesar dos desafios e das áreas que necessitam de melhorias, o projeto proporcionou um grande aprendizado. Aprendemos muito sobre a integração de APIs com Unity, manipulação de dados em tempo real e como esses dados podem influenciar o comportamento de objetos em um ambiente 3D. Também obtivemos uma valiosa experiência na resolução de bugs e no refinamento de funcionalidades complexas. No geral, foi uma experiência enriquecedora, que nos deixou mais preparados para futuros projetos. 
+![](https://github.com/V4nz05/PI3/blob/main/pi3.png)
 
 ## Conclusão
 
