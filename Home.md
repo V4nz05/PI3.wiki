@@ -62,9 +62,12 @@ Apesar dos desafios e das áreas que necessitam de melhorias, o projeto proporci
 
 ### Conclusão
 
-A integração de APIs em projetos de desenvolvimento de software é uma habilidade indispensável para desenvolvedores que desejam criar soluções modernas, dinâmicas e escaláveis. Este projeto demonstra a importância do consumo de APIs no contexto de uma aplicação prática, destacando a utilização de C# para o consumo de dados meteorológicos e de navegação. Através do desenvolvimento de uma interface interativa no Unity, buscamos não apenas apresentar dados de forma visualmente atraente, mas também criar uma experiência de usuário envolvente e intuitiva.
+A integração de APIs em projetos de desenvolvimento de software é uma habilidade crucial para criar soluções modernas, dinâmicas e escaláveis. Este projeto ilustra claramente a importância do consumo de APIs, destacando a utilização de C# para a obtenção e manipulação de dados meteorológicos. Ao desenvolver uma interface interativa no Unity, buscamos não apenas apresentar os dados de maneira funcional, mas também torná-los visualmente atraentes e informativos.
 
-Ao longo do processo, enfatizamos a importância de uma abordagem sistemática, desde a coleta e processamento de dados até a sua integração em um ambiente visual de alta qualidade. O projeto não só reforça conceitos fundamentais de integração de sistemas, mas também oferece um caso de estudo prático sobre como tecnologias modernas e práticas de programação podem ser combinadas para criar soluções inovadoras. Em última análise, o sucesso deste projeto dependerá da aplicação rigorosa das melhores práticas de desenvolvimento, garantindo um produto final que seja robusto, preciso e acessível a seus usuários.
+Apesar dos avanços, algumas áreas ainda precisam de aprimoramento. Identificamos pequenos bugs que afetaram a experiência do usuário e observamos que a interface pode ser melhorada para oferecer uma interação mais intuitiva e esteticamente agradável. Adicionalmente, enfrentamos problemas com a amostragem dos dados na cena, resultando em uma representação incorreta, embora os dados sejam acessíveis pelo console.
+
+Apesar desses desafios, o projeto foi uma experiência de aprendizado valiosa. A integração de APIs com Unity e a manipulação de dados em tempo real aprofundaram nossa compreensão dos aspectos técnicos envolvidos. A experiência adquirida na resolução de problemas e no refinamento de funcionalidades complexas foi extremamente enriquecedora. Em resumo, o projeto alcançou seus objetivos principais e serviu como uma base sólida para futuros desenvolvimentos e melhorias.
+
 
 ### Dificuldades encontradas
 
